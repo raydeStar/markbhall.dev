@@ -140,6 +140,15 @@ h1, h2, h3 { text-wrap: balance; }
 .article-diagram picture { display: block; }
 .article-diagram img { margin: 0; }
 .article-diagram figcaption { margin-top: .7em; color: var(--muted); font: 400 14px/1.55 var(--sans); }
+.art-comparison { margin: 1em 0 2.2em; }
+.art-comparison-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.art-comparison-pair a { display: block; text-decoration: none; }
+.art-comparison-pair span { display: block; margin-bottom: .45em; color: var(--muted); font: 500 12px/1.4 var(--mono); }
+.art-comparison-pair img { margin: 0; aspect-ratio: 16 / 9; object-fit: cover; object-position: center top; }
+.art-comparison figcaption { margin-top: .7em; color: var(--muted); font: 400 14px/1.55 var(--sans); }
+@media (max-width: 600px) {
+  .art-comparison-pair { grid-template-columns: 1fr; }
+}
 .prose strong { color: #0e0d0b; }
 .prose a { color: var(--blue); font-weight: 600; }
 .prose ul, .prose ol { padding-left: 1.4em; }

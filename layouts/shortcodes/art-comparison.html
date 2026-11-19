@@ -1,0 +1,19 @@
+{{- $name := .Get "subject" -}}
+<figure class="art-comparison" aria-label="{{ $name }} comparison">
+  <div class="art-comparison-pair">
+    {{- range $kind := slice "concept" "game" }}
+      {{- $label := cond (eq $kind "concept") "October concept art" "In-game screenshot" }}
+      {{- $image := $.Page.Resources.Get (printf "%s-%s.webp" ($.Get "id") $kind) }}
+      {{- with $image }}
+        <a href="{{ .RelPermalink }}" aria-label="Open full {{ $label | lower }} of {{ $name }}">
+          <span>{{ $label }}</span>
+          <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"
+            alt="{{ $.Get (printf "%sAlt" $kind) }}" loading="lazy" decoding="async">
+        </a>
+      {{- else }}
+        {{- errorf "Missing %s comparison image for %s at %s" $kind $name $.Position }}
+      {{- end }}
+    {{- end }}
+  </div>
+  <figcaption>{{ .Inner | markdownify }}</figcaption>
+</figure>
