@@ -3,6 +3,8 @@
 Personal site and technical writing for Mark Hall, built with Hugo and deployed
 to GitHub Pages.
 
+[Read the engineering notes](https://markbhall.dev/) · [Explore the Stillwater 3D village](https://markbhall.dev/stillwater/) · [Making Clanker Heroes at MegaJam](https://markbhall.dev/writing/making-clanker-heroes/)
+
 ## Local preview
 
 ```powershell
