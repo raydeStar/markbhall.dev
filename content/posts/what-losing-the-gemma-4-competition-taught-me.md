@@ -6,6 +6,9 @@ slug: "what-losing-the-gemma-4-competition-taught-me"
 description: "I didn't place in Kaggle's Gemma 4 agent competition. Two months of careful losing changed how I run experiments."
 tags: ["ai-agents", "evaluation", "kaggle", "gemma"]
 ShowToc: true
+footerText: "The code, configurations, experiment ledger, scores and analyses from the competition live in the gemma-4-developer-agent repository."
+footerLink: "https://github.com/raydeStar/gemma-4-developer-agent"
+footerLabel: "View the Gemma 4 work on GitHub"
 ---
 
 Google's Gemma 4 Developer Agent competition on Kaggle closed on December 2. I
