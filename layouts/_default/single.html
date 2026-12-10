@@ -25,8 +25,9 @@
   <footer class="article-footer shell article-shell">
     <p class="eyebrow"><span></span> Keep exploring</p>
     <h2>Follow the experiment in public.</h2>
-    <p>The code, evidence, and current research record live in the Sir Thaddeus repository.</p>
-    <a class="button primary" href="{{ site.Params.sirThaddeus }}">View Sir Thaddeus on GitHub <span aria-hidden="true">↗</span></a>
+    {{- /* A post can point this block at its own repo with footerText, footerLink and footerLabel; otherwise it shows Sir Thaddeus. */ -}}
+    <p>{{ .Params.footerText | default "The code, evidence, and current research record live in the Sir Thaddeus repository." }}</p>
+    <a class="button primary" href="{{ .Params.footerLink | default site.Params.sirThaddeus }}">{{ .Params.footerLabel | default "View Sir Thaddeus on GitHub" }} <span aria-hidden="true">↗</span></a>
   </footer>
   {{ end }}
 </article>
